@@ -1,6 +1,6 @@
 ---
 name: update-dependencies
-description: Update NuGet and npm packages safely, one group at a time, with checks between steps. Use when asked to update dependencies, fix a vulnerable package, or act on the "Vulnerable dependencies" issue.
+description: Update NuGet, npm and Composer packages safely, one group at a time, with checks between steps. Use when asked to update dependencies, fix a vulnerable package, or act on the "Vulnerable dependencies" issue.
 ---
 
 # Update dependencies
@@ -18,6 +18,8 @@ all `@angular/*`, all `Microsoft.AspNetCore.*` and `Microsoft.EntityFrameworkCor
 - npm: `<%= update %>`. For Angular majors use `just ng update @angular/core @angular/cli`,
   which also migrates code.
 - NuGet: change the version in the `.csproj` (or `dotnet add <project> package <name> --version <v>`).
+- Composer (WordPress projects' PHP tools): `composer update <package>` the way the justfile's `outdated` recipe runs
+  composer. WordPress and its plugins aren't dependencies here: they update in each site's wp-admin.
 - A vulnerable package you don't reference directly: update the package that brings it in; only if that's
   impossible, add a direct reference to the fixed version and say so in the commit body.
 

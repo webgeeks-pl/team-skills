@@ -43,6 +43,27 @@
 			"sources": [{ "paths": ["skills/ef"] }]
 		},
 		{
+			"id": "wordpress",
+			"label": "WordPress and WooCommerce: plugins, blocks, block themes, patterns, WP-CLI, REST API, performance",
+			"for": ["wordpress"],
+			"sources": [
+				{ "paths": ["skills/wordpress"] },
+				{
+					"repo": "https://github.com/WordPress/agent-skills.git",
+					"commit": "2410a9f553542c213f1605db8e02e70acae8e43a",
+					"paths": [
+						"skills/wp-plugin-development",
+						"skills/wp-block-development",
+						"skills/wp-block-themes",
+						"skills/wp-patterns",
+						"skills/wp-wpcli-and-ops",
+						"skills/wp-rest-api",
+						"skills/wp-performance"
+					]
+				}
+			]
+		},
+		{
 			"id": "e2e",
 			"label": "End-to-end tests and browser automation (Playwright)",
 			"for": ["e2e"],
