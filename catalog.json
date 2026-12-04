@@ -1,0 +1,159 @@
+{
+	"categories": [
+		{
+			"id": "common",
+			"label": "Everyday work: commits, settings, dependencies, verifying",
+			"required": true,
+			"sources": [{ "paths": ["skills/common"] }]
+		},
+		{
+			"id": "angular",
+			"label": "Angular",
+			"for": ["angular"],
+			"sources": [{ "paths": ["skills/angular"] }]
+		},
+		{
+			"id": "react",
+			"label": "React",
+			"for": ["react"],
+			"sources": [{ "paths": ["skills/react"] }]
+		},
+		{
+			"id": "next",
+			"label": "Next.js",
+			"for": ["next"],
+			"sources": [{ "paths": ["skills/next"] }]
+		},
+		{
+			"id": "astro",
+			"label": "Astro",
+			"for": ["astro"],
+			"sources": [{ "paths": ["skills/astro"] }]
+		},
+		{
+			"id": "aspnet",
+			"label": "ASP.NET API",
+			"for": ["aspnet"],
+			"sources": [{ "paths": ["skills/aspnet"] }]
+		},
+		{
+			"id": "ef",
+			"label": "EF Core migrations",
+			"for": ["database"],
+			"sources": [{ "paths": ["skills/ef"] }]
+		},
+		{
+			"id": "e2e",
+			"label": "End-to-end tests and browser automation (Playwright)",
+			"for": ["e2e"],
+			"sources": [
+				{ "paths": ["skills/e2e"] },
+				{
+					"repo": "https://github.com/lackeyjb/playwright-skill.git",
+					"commit": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
+					"paths": ["skills/playwright-skill"]
+				}
+			]
+		},
+		{
+			"id": "web",
+			"label": "Modern web platform guidance (Chrome team)",
+			"for": ["frontend"],
+			"sources": [
+				{
+					"repo": "https://github.com/GoogleChrome/modern-web-guidance.git",
+					"commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+					"paths": ["skills/modern-web-guidance"]
+				}
+			]
+		},
+		{
+			"id": "design",
+			"label": "UI design and taste: impeccable, taste, ui-ux-pro-max, awwwards design",
+			"sources": [
+				{
+					"repo": "https://github.com/pbakaus/impeccable.git",
+					"commit": "63469aab280ac4e0829ef97f85f7a224c85569ca",
+					"paths": [".agents/skills/impeccable"]
+				},
+				{
+					"repo": "https://github.com/Leonxlnx/taste-skill.git",
+					"commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+					"paths": ["skills/taste-skill"]
+				},
+				{
+					"repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+					"commit": "0cc7527f7ab6308c7049d548f4e12e4ab58c09bb",
+					"paths": [".claude/skills"]
+				},
+				{
+					"repo": "https://github.com/modbender/skill-library-mcp.git",
+					"commit": "d9c8fe903b5b4e82237dbe8d0df8567783022e18",
+					"paths": ["data/awwwards-design"]
+				}
+			]
+		},
+		{
+			"id": "motion",
+			"label": "Animation and scroll storytelling: GSAP, web animation, awwwards-style motion",
+			"sources": [
+				{
+					"repo": "https://github.com/greensock/gsap-skills.git",
+					"commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+					"paths": ["skills"]
+				},
+				{
+					"repo": "https://github.com/iart-ai/web-animation-skills.git",
+					"commit": "ed3a045192679b24d32090ee7a983871311ababd",
+					"paths": ["skills"]
+				},
+				{
+					"repo": "https://github.com/DevMartinese/awwwards-animations-skill.git",
+					"commit": "c92d00b1e09a510120f6d61957ab7cb10d82c14f",
+					"paths": ["."]
+				},
+				{
+					"repo": "https://github.com/MengTo/Skills.git",
+					"commit": "30809c854cc642f6f0b5b9d1e346edc7a1b02247",
+					"paths": [
+						"agent-skills/web-design/build-awwwards-quality-sites",
+						"agent-skills/web-design/cinematic-scroll-storytelling"
+					]
+				}
+			]
+		},
+		{
+			"id": "3d",
+			"label": "3D with three.js and React Three Fiber",
+			"sources": [
+				{
+					"repo": "https://github.com/CloudAI-X/threejs-skills.git",
+					"commit": "0e181866f095b5f06d005133876e926515390d95",
+					"paths": ["skills"]
+				}
+			]
+		},
+		{
+			"id": "marketing",
+			"label": "Marketing: copy, SEO, launches, pricing (53 skills)",
+			"sources": [
+				{
+					"repo": "https://github.com/coreyhaines31/marketingskills.git",
+					"commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+					"paths": ["skills"]
+				}
+			]
+		},
+		{
+			"id": "writing",
+			"label": "Writing that doesn't read like AI (humanizer)",
+			"sources": [
+				{
+					"repo": "https://github.com/blader/humanizer.git",
+					"commit": "a32f24407364c74c812b43c15926d638bee1e072",
+					"paths": ["."]
+				}
+			]
+		}
+	]
+}
