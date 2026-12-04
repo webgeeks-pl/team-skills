@@ -14,12 +14,17 @@ other plugins and all content live on each site, not in git. Read `docs/wordpres
 |---|---|
 | Behaviour: prices, checkout, emails, shortcodes, admin screens | the plugin, one file per feature in `<%= pluginDir %>/includes/`, required from `<%= wpSlug %>.php` |
 | Interactive UI on a page (a configurator, a calculator) | a React block in `<%= pluginDir %>/src/<block>/`, if the folder exists; copy an existing block's files |
-| Colours, fonts, spacing | `theme.json` in the theme |
-| A template's layout | copy the template from the parent theme into `<%= themeDir %>/` under the same path, then edit the copy |
+| Colours, fonts, spacing | `<%= themeDir %>/theme.json`, only the values that differ from the parent theme |
+| A template's layout, the header, the footer | a copy in `<%= themeDir %>/templates/` or `parts/` of only the one you change |
+| A layout for some pages | a new template in `<%= themeDir %>/templates/`, listed under `customTemplates` in `theme.json` |
 | Something a well-kept free plugin already does | that plugin: add its slug to `<%= siteDir %>/site.json`, then `just wp-setup` |
 
 Prefer a hook or filter over copying a WooCommerce template: copies go stale when WooCommerce updates. Find the hook in
 WooCommerce's source (`just wp eval 'echo WC_ABSPATH;'` shows where it is in the container).
+
+Design changes can also be made in the local Site Editor (http://localhost:8080/wp-admin/site-editor.php);
+`just theme-save` then writes them into the theme files. Never leave them only in the database: they'd reach no other
+site.
 
 ## Rules
 
@@ -30,6 +35,9 @@ WooCommerce's source (`just wp eval 'echo WC_ABSPATH;'` shows where it is in the
 - Settings an admin changes go in options (`get_option`), registered with the Settings API; secrets, like API keys,
   go in team-secrets for the deploys, not in code.
 - Never edit files of WordPress or another plugin, and never commit them.
+- Don't copy a parent template unless you change it: a copy no longer gets the parent theme's fixes.
+- Block markup in `.html` templates must stay valid: keep each block's comment and its HTML in step, or the editor
+  shows "This block contains unexpected content".
 
 ## Check it
 
