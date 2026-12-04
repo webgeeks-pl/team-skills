@@ -45,3 +45,6 @@ A skill is instructions an agent follows, and some come with scripts it runs. Be
 changed: the `SKILL.md`, its reference files and anything under `scripts/`. Then put the full commit hash in the
 catalog. Nothing reaches a project until someone runs `just skills-update` there, which moves the project to the
 newest commit of this repository.
+
+`node check.mjs` checks that every pin and path exists and that no two skills share a name. CI runs it on every push,
+and weekly too, since a source can delete the commit it's pinned to.
