@@ -37,7 +37,8 @@ A path is either a skill (a folder with a `SKILL.md`) or a folder of skills. `".
 skill. Skills are named by the `name` in their `SKILL.md`, and two skills with the same name in one project are an
 error.
 
-`for` matches: `angular`, `react`, `next`, `astro`, `frontend` (any of them), `aspnet`, `database`, `e2e`.
+`for` matches: `angular`, `react`, `next`, `astro`, `frontend` (any of them), `aspnet`, `database`, `e2e`,
+`wordpress`, `woocommerce`.
 
 ## Adding or updating a third-party skill
 

@@ -166,6 +166,34 @@
 			]
 		},
 		{
+			"id": "seo",
+			"label": "SEO: page and site checks, fixes in the code, structured data, AI search, llms.txt",
+			"for": ["astro", "next", "wordpress"],
+			"sources": [
+				{
+					"repo": "https://github.com/kpab/seo-mastery-agent-skills.git",
+					"commit": "b1a3516c3622b32ec10d993f522e9714b9b7e52e",
+					"paths": [".claude/skills/seo-mastery"]
+				},
+				{
+					"repo": "https://github.com/akootahq/seo-agent-skills.git",
+					"commit": "6b84a0cff7255baa69712aedba877e35c06a5046",
+					"paths": [
+						"plugins/seo-agent-skills/skills/brand-context",
+						"plugins/seo-agent-skills/skills/page-check",
+						"plugins/seo-agent-skills/skills/technical-seo",
+						"plugins/seo-agent-skills/skills/images",
+						"plugins/seo-agent-skills/skills/international-seo",
+						"plugins/seo-agent-skills/skills/aeo-audit",
+						"plugins/seo-agent-skills/skills/llms-txt",
+						"plugins/seo-agent-skills/skills/content-refresh",
+						"plugins/seo-agent-skills/skills/seo-fix",
+						"plugins/seo-agent-skills/skills/verify-fix"
+					]
+				}
+			]
+		},
+		{
 			"id": "writing",
 			"label": "Writing that doesn't read like AI (humanizer)",
 			"sources": [
