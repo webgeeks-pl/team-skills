@@ -167,7 +167,7 @@
 		},
 		{
 			"id": "security",
-			"label": "Security: hardening (headers, CSP, CORS, auth, input), OWASP reviews, dependencies, CI, form spam, high traffic",
+			"label": "Security: hardening (headers, CSP, CORS, auth, input), OWASP reviews, dependencies, CI, form spam, high traffic, GDPR",
 			"for": ["frontend", "aspnet", "wordpress"],
 			"sources": [
 				{ "paths": ["skills/security"] },
